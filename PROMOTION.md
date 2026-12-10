@@ -1,6 +1,6 @@
 # Dataset-only promotion draft
 
-Status: prepared only; not posted. Use only after independent check and confirmed live core URL. This is for the dataset, not the held story.
+Status: independently checked dataset is live; copy prepared only, not posted. This is for the dataset, not the held story.
 
 South Korea recorded about 220,000 births in the first nine months of 2026, up 14% from the same period a year earlier. The latest official data are now available as CSVs, alongside annual births and fertility since 1970, age-specific birth rates and marriage counts.
 
