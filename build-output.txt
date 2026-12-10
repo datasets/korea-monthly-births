@@ -1,0 +1,18 @@
+annual-births.csv 56
+age-specific-fertility.csv 45
+female-population.csv 11
+monthly-vital-statistics.csv 28
+quarterly-vital-statistics.csv 9
+annual-vital-statistics.csv 6
+monthly-births-cumulative.csv 28
+{
+  "jan_sep_2026": 218896,
+  "jan_sep_2025": 191593,
+  "jan_sep_change": 14.250520634887497,
+  "births_2025": 254341,
+  "births_2023": 230028,
+  "births_2015": 438420,
+  "recovered_2015_2023_decline_pct": 11.666954585588698,
+  "births_2025_vs_2015_pct": -41.98690753159071,
+  "monthly_2026_sum": 218897
+}

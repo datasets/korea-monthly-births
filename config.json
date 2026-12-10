@@ -1,0 +1,18 @@
+{
+  "contentExclude": [
+    "archive",
+    "scripts",
+    "AGENTS.md",
+    "build.py",
+    "package.json",
+    "package-lock.json",
+    "node_modules",
+    ".github",
+    "FACT.md",
+    "PROMOTION.md",
+    "statistics.json",
+    "source-manifest.json",
+    "VALIDATION.md",
+    "PROVENANCE.md"
+  ]
+}

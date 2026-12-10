@@ -1,0 +1,699 @@
+{
+  "name": "korea-monthly-births",
+  "title": "South Korea births, fertility and vital statistics",
+  "description": "Monthly births through September 2026, with annual birth and fertility history since 1970 and age-specific rates since 1981.",
+  "version": "1.0.0",
+  "status": "structured",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "CC BY 4.0: extracted factual tables and original compilation only",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sourceLicenses": [
+    {
+      "name": "KOGL-Type-1",
+      "title": "Korea Open Government Licence Type 1 (attribution), source reports",
+      "path": "https://www.kogl.or.kr/info/licenseType1.do",
+      "evidence": "Annual PDF cover; September 2026 release page"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Ministry of Data and Statistics: Birth Statistics in 2025, final",
+      "path": "https://mods.go.kr/board.es?act=view&bid=204&list_no=446625&mid=a10301020300"
+    },
+    {
+      "title": "Ministry of Data and Statistics: September 2026 Population Trends",
+      "path": "https://mods.go.kr/board.es?act=view&bid=204&list_no=448084&mid=a10301020100"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "DataHub",
+      "role": "maintainer",
+      "path": "https://datahub.io"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-10"
+  },
+  "resources": [
+    {
+      "name": "age-specific-fertility",
+      "path": "data/age-specific-fertility.csv",
+      "title": "Age specific fertility",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "year",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "total_fertility_rate",
+            "type": "number",
+            "description": "Hypothetical births per woman under current age-specific fertility rates",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "age_15_19",
+            "type": "number",
+            "description": "Live births per 1,000 women; 15–19",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "age_20_24",
+            "type": "number",
+            "description": "Live births per 1,000 women; 20–24",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "age_25_29",
+            "type": "number",
+            "description": "Live births per 1,000 women; 25–29",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "age_30_34",
+            "type": "number",
+            "description": "Live births per 1,000 women; 30–34",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "age_35_39",
+            "type": "number",
+            "description": "Live births per 1,000 women; 35–39",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "age_40_44",
+            "type": "number",
+            "description": "Live births per 1,000 women; 40–44",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "age_45_49",
+            "type": "number",
+            "description": "Live births per 1,000 women; 45–49",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "annual-births",
+      "path": "data/annual-births.csv",
+      "title": "Annual births",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "year",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "births",
+            "type": "integer",
+            "description": "Live births to Korean nationals resident in Korea; persons",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "crude_birth_rate",
+            "type": "number",
+            "description": "crude birth rate",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "total_fertility_rate",
+            "type": "number",
+            "description": "Hypothetical births per woman under current age-specific fertility rates",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "annual-vital-statistics",
+      "path": "data/annual-vital-statistics.csv",
+      "title": "Annual vital statistics",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "year",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "births",
+            "type": "integer",
+            "description": "Live births to Korean nationals resident in Korea; persons",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "deaths",
+            "type": "integer",
+            "description": "Deaths of Korean nationals resident in Korea; persons",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "natural_change",
+            "type": "integer",
+            "description": "Published births minus deaths, subject to independent rounding; persons",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "marriages",
+            "type": "integer",
+            "description": "Registered marriages, including eligible overseas registrations; cases",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "divorces",
+            "type": "integer",
+            "description": "divorces",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "crude_birth_rate",
+            "type": "number",
+            "description": "crude birth rate",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "crude_death_rate",
+            "type": "number",
+            "description": "crude death rate",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "natural_change_rate",
+            "type": "number",
+            "description": "natural change rate",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "crude_marriage_rate",
+            "type": "number",
+            "description": "crude marriage rate",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "crude_divorce_rate",
+            "type": "number",
+            "description": "crude divorce rate",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "female-population",
+      "path": "data/female-population.csv",
+      "title": "Female population",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "year",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "age_15_49_thousands",
+            "type": "number",
+            "description": "Mid-year registered female population, thousands; 15–49",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "age_15_19_thousands",
+            "type": "number",
+            "description": "Mid-year registered female population, thousands; 15–19",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "age_20_24_thousands",
+            "type": "number",
+            "description": "Mid-year registered female population, thousands; 20–24",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "age_25_29_thousands",
+            "type": "number",
+            "description": "Mid-year registered female population, thousands; 25–29",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "age_30_34_thousands",
+            "type": "number",
+            "description": "Mid-year registered female population, thousands; 30–34",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "age_35_39_thousands",
+            "type": "number",
+            "description": "Mid-year registered female population, thousands; 35–39",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "age_40_44_thousands",
+            "type": "number",
+            "description": "Mid-year registered female population, thousands; 40–44",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "age_45_49_thousands",
+            "type": "number",
+            "description": "Mid-year registered female population, thousands; 45–49",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "age_25_39_thousands",
+            "type": "number",
+            "description": "Mid-year registered female population, thousands; 25–39",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": "year"
+      }
+    },
+    {
+      "name": "monthly-births-cumulative",
+      "path": "data/monthly-births-cumulative.csv",
+      "title": "Monthly births cumulative",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "yearmonth",
+            "description": "month",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "births",
+            "type": "integer",
+            "description": "Live births to Korean nationals resident in Korea; persons",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year_on_year_pct",
+            "type": "number",
+            "description": "year on year pct",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year_to_date_births",
+            "type": "integer",
+            "description": "year to date births",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year_to_date_pct",
+            "type": "number",
+            "description": "year to date pct",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Final annual-source count or provisional 2026 estimate",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": "month"
+      }
+    },
+    {
+      "name": "monthly-vital-statistics",
+      "path": "data/monthly-vital-statistics.csv",
+      "title": "Monthly vital statistics",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "month",
+            "type": "yearmonth",
+            "description": "month",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "births",
+            "type": "integer",
+            "description": "Live births to Korean nationals resident in Korea; persons",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "deaths",
+            "type": "integer",
+            "description": "Deaths of Korean nationals resident in Korea; persons",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "natural_change",
+            "type": "integer",
+            "description": "Published births minus deaths, subject to independent rounding; persons",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "marriages",
+            "type": "integer",
+            "description": "Registered marriages, including eligible overseas registrations; cases",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "divorces",
+            "type": "integer",
+            "description": "divorces",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "crude_birth_rate",
+            "type": "number",
+            "description": "crude birth rate",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "crude_death_rate",
+            "type": "number",
+            "description": "crude death rate",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "natural_change_rate",
+            "type": "number",
+            "description": "natural change rate",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "crude_marriage_rate",
+            "type": "number",
+            "description": "crude marriage rate",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "crude_divorce_rate",
+            "type": "number",
+            "description": "crude divorce rate",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Final annual-source count or provisional 2026 estimate",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": "month"
+      }
+    },
+    {
+      "name": "quarterly-vital-statistics",
+      "path": "data/quarterly-vital-statistics.csv",
+      "title": "Quarterly vital statistics",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "quarter",
+            "type": "string",
+            "description": "quarter",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "births",
+            "type": "integer",
+            "description": "Live births to Korean nationals resident in Korea; persons",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "deaths",
+            "type": "integer",
+            "description": "Deaths of Korean nationals resident in Korea; persons",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "natural_change",
+            "type": "integer",
+            "description": "Published births minus deaths, subject to independent rounding; persons",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "marriages",
+            "type": "integer",
+            "description": "Registered marriages, including eligible overseas registrations; cases",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "divorces",
+            "type": "integer",
+            "description": "divorces",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "crude_birth_rate",
+            "type": "number",
+            "description": "crude birth rate",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "crude_death_rate",
+            "type": "number",
+            "description": "crude death rate",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "natural_change_rate",
+            "type": "number",
+            "description": "natural change rate",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "crude_marriage_rate",
+            "type": "number",
+            "description": "crude marriage rate",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "crude_divorce_rate",
+            "type": "number",
+            "description": "crude divorce rate",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "description": "Final annual-source count or provisional 2026 estimate",
+            "constraints": {
+              "required": true
+            }
+          }
+        ],
+        "primaryKey": "quarter"
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "annual-birth-history",
+      "title": "South Korea live births, 1970–2025",
+      "resources": [
+        "annual-births"
+      ],
+      "specType": "plot",
+      "spec": {
+        "marks": [
+          {
+            "type": "line",
+            "data": {
+              "resource": "annual-births"
+            },
+            "x": "year",
+            "y": "births",
+            "stroke": "#111827"
+          }
+        ],
+        "x": {
+          "label": null
+        },
+        "y": {
+          "label": "Live births",
+          "zero": true
+        }
+      }
+    },
+    {
+      "name": "monthly-birth-count",
+      "title": "South Korea monthly live births, June 2024–September 2026",
+      "resources": [
+        "monthly-vital-statistics"
+      ],
+      "specType": "plot",
+      "spec": {
+        "marks": [
+          {
+            "type": "line",
+            "data": {
+              "resource": "monthly-vital-statistics"
+            },
+            "x": "month",
+            "y": "births",
+            "stroke": "#111827"
+          }
+        ],
+        "x": {
+          "label": null
+        },
+        "y": {
+          "label": "Live births per month",
+          "zero": true
+        }
+      }
+    }
+  ]
+}
