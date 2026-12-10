@@ -660,16 +660,7 @@
         ],
         "x": {
           "label": null,
-          "tickFormat": "d",
-          "ticks": [
-            1970,
-            1980,
-            1990,
-            2000,
-            2010,
-            2020,
-            2025
-          ]
+          "tickFormat": "d"
         },
         "y": {
           "label": "Live births",
@@ -702,16 +693,9 @@
           }
         ],
         "x": {
+          "type": "utc",
           "label": null,
-          "type": "point",
-          "ticks": [
-            "2024-06",
-            "2024-12",
-            "2025-06",
-            "2025-12",
-            "2026-06",
-            "2026-09"
-          ]
+          "tickFormat": "%b %Y"
         },
         "y": {
           "label": "Live births per month",
@@ -721,7 +705,10 @@
             30000
           ]
         },
-        "marginLeft": 65
+        "marginLeft": 65,
+        "dateFields": [
+          "month"
+        ]
       }
     }
   ]
