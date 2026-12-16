@@ -721,7 +721,7 @@
             "y": "births",
             "text": "label",
             "dx": -4,
-            "dy": -14,
+            "dy": -30,
             "textAnchor": "end"
           }
         ],
@@ -736,8 +736,7 @@
             0,
             1100000
           ],
-          "grid": true,
-          "tickFormat": ","
+          "grid": true
         },
         "marginLeft": 70,
         "height": 380
