@@ -641,7 +641,7 @@
   "views": [
     {
       "name": "annual-birth-history",
-      "title": "South Korea live births, 1970\u20132025",
+      "title": "South Korea's births are rising again after a record low in 2023",
       "resources": [
         "annual-births"
       ],
@@ -656,6 +656,73 @@
             "x": "year",
             "y": "births",
             "stroke": "#111827"
+          },
+          {
+            "type": "dot",
+            "x": "year",
+            "y": "births",
+            "r": 3,
+            "fill": "#111827",
+            "stroke": "#111827",
+            "staticData": [
+              {
+                "year": 2023,
+                "births": 230028
+              },
+              {
+                "year": 2025,
+                "births": 254341
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1970,
+                "births": 1006645,
+                "label": "1970: about 1 million"
+              }
+            ],
+            "x": "year",
+            "y": "births",
+            "text": "label",
+            "dx": 8,
+            "dy": -4,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2023,
+                "births": 230028,
+                "label": "2023: 230,000, the lowest on record"
+              }
+            ],
+            "x": "year",
+            "y": "births",
+            "text": "label",
+            "dx": -6,
+            "dy": 18,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2025,
+                "births": 254341,
+                "label": "2025: 254,000"
+              }
+            ],
+            "x": "year",
+            "y": "births",
+            "text": "label",
+            "dx": -4,
+            "dy": -14,
+            "textAnchor": "end"
           }
         ],
         "x": {
@@ -663,15 +730,19 @@
           "tickFormat": "d"
         },
         "y": {
-          "label": "Live births",
+          "label": "Live births a year",
           "zero": true,
           "domain": [
             0,
             1100000
-          ]
+          ],
+          "grid": true,
+          "tickFormat": ","
         },
-        "marginLeft": 85
-      }
+        "marginLeft": 70,
+        "height": 380
+      },
+      "description": "Live births per year. Births fell from about 1 million in 1970 to 230,000 in 2023, then rose two years running, to 254,000 in 2025. Provisional figures put January to September 2026 another 14% higher."
     },
     {
       "name": "monthly-birth-count",
