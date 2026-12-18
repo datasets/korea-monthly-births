@@ -1,7 +1,7 @@
 {
   "name": "korea-monthly-births",
   "title": "South Korea births, fertility and vital statistics",
-  "description": "Monthly births through September 2026, with annual birth and fertility history since 1970 and age-specific rates since 1981.",
+  "description": "Births in South Korea fell from about 1 million in 1970 to 230,000 in 2023, then rose two years running to 254,000 in 2025, and January to September 2026 ran 14% above 2025. Monthly births through September 2026, with annual births and fertility since 1970 and age-specific rates since 1981.",
   "version": "1.0.0",
   "status": "structured",
   "licenses": [
@@ -68,7 +68,7 @@
           {
             "name": "age_15_19",
             "type": "number",
-            "description": "Live births per 1,000 women; 15\u201319",
+            "description": "Live births per 1,000 women; 15–19",
             "constraints": {
               "required": true
             }
@@ -76,7 +76,7 @@
           {
             "name": "age_20_24",
             "type": "number",
-            "description": "Live births per 1,000 women; 20\u201324",
+            "description": "Live births per 1,000 women; 20–24",
             "constraints": {
               "required": true
             }
@@ -84,7 +84,7 @@
           {
             "name": "age_25_29",
             "type": "number",
-            "description": "Live births per 1,000 women; 25\u201329",
+            "description": "Live births per 1,000 women; 25–29",
             "constraints": {
               "required": true
             }
@@ -92,7 +92,7 @@
           {
             "name": "age_30_34",
             "type": "number",
-            "description": "Live births per 1,000 women; 30\u201334",
+            "description": "Live births per 1,000 women; 30–34",
             "constraints": {
               "required": true
             }
@@ -100,7 +100,7 @@
           {
             "name": "age_35_39",
             "type": "number",
-            "description": "Live births per 1,000 women; 35\u201339",
+            "description": "Live births per 1,000 women; 35–39",
             "constraints": {
               "required": true
             }
@@ -108,7 +108,7 @@
           {
             "name": "age_40_44",
             "type": "number",
-            "description": "Live births per 1,000 women; 40\u201344",
+            "description": "Live births per 1,000 women; 40–44",
             "constraints": {
               "required": true
             }
@@ -116,7 +116,7 @@
           {
             "name": "age_45_49",
             "type": "number",
-            "description": "Live births per 1,000 women; 45\u201349",
+            "description": "Live births per 1,000 women; 45–49",
             "constraints": {
               "required": true
             }
@@ -288,7 +288,7 @@
           {
             "name": "age_15_49_thousands",
             "type": "number",
-            "description": "Mid-year registered female population, thousands; 15\u201349",
+            "description": "Mid-year registered female population, thousands; 15–49",
             "constraints": {
               "required": true
             }
@@ -296,7 +296,7 @@
           {
             "name": "age_15_19_thousands",
             "type": "number",
-            "description": "Mid-year registered female population, thousands; 15\u201319",
+            "description": "Mid-year registered female population, thousands; 15–19",
             "constraints": {
               "required": true
             }
@@ -304,7 +304,7 @@
           {
             "name": "age_20_24_thousands",
             "type": "number",
-            "description": "Mid-year registered female population, thousands; 20\u201324",
+            "description": "Mid-year registered female population, thousands; 20–24",
             "constraints": {
               "required": true
             }
@@ -312,7 +312,7 @@
           {
             "name": "age_25_29_thousands",
             "type": "number",
-            "description": "Mid-year registered female population, thousands; 25\u201329",
+            "description": "Mid-year registered female population, thousands; 25–29",
             "constraints": {
               "required": true
             }
@@ -320,7 +320,7 @@
           {
             "name": "age_30_34_thousands",
             "type": "number",
-            "description": "Mid-year registered female population, thousands; 30\u201334",
+            "description": "Mid-year registered female population, thousands; 30–34",
             "constraints": {
               "required": true
             }
@@ -328,7 +328,7 @@
           {
             "name": "age_35_39_thousands",
             "type": "number",
-            "description": "Mid-year registered female population, thousands; 35\u201339",
+            "description": "Mid-year registered female population, thousands; 35–39",
             "constraints": {
               "required": true
             }
@@ -336,7 +336,7 @@
           {
             "name": "age_40_44_thousands",
             "type": "number",
-            "description": "Mid-year registered female population, thousands; 40\u201344",
+            "description": "Mid-year registered female population, thousands; 40–44",
             "constraints": {
               "required": true
             }
@@ -344,7 +344,7 @@
           {
             "name": "age_45_49_thousands",
             "type": "number",
-            "description": "Mid-year registered female population, thousands; 45\u201349",
+            "description": "Mid-year registered female population, thousands; 45–49",
             "constraints": {
               "required": true
             }
@@ -352,7 +352,7 @@
           {
             "name": "age_25_39_thousands",
             "type": "number",
-            "description": "Mid-year registered female population, thousands; 25\u201339",
+            "description": "Mid-year registered female population, thousands; 25–39",
             "constraints": {
               "required": true
             }
@@ -745,7 +745,7 @@
     },
     {
       "name": "monthly-birth-count",
-      "title": "South Korea monthly live births, June 2024\u2013September 2026",
+      "title": "Monthly births in 2026 are running 14% above 2025",
       "resources": [
         "monthly-vital-statistics"
       ],

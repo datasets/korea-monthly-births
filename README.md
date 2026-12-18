@@ -1,4 +1,4 @@
-South Korea's monthly births, marriages and deaths, with the longer history of births and fertility. The latest figures cover September 2026.
+Births in South Korea fell from about 1 million in 1970 to 230,000 in 2023, then rose two years running to 254,000 in 2025, and January to September 2026 ran 14% above 2025. South Korea's monthly births, marriages and deaths, with the longer history of births and fertility. The latest figures cover September 2026.
 
 ## What stands out
 
